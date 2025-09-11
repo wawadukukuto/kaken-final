@@ -28,5 +28,3 @@ production:
   <<: *default
   
 
-cable:
-  <<: *default
