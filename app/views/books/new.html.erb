@@ -1,0 +1,12 @@
+<h1>本を登録する</h1>
+
+<%= form_with(model: @book, local: true) do |form| %>
+  <div>
+    <%= form.label :title, "本の名前" %>
+    <%= form.text_field :title %>
+  </div>
+
+  <div>
+    <%= form.submit "登録" %>
+  </div>
+<% end %>

@@ -1,0 +1,29 @@
+<% if current_user.barcode_number.present? %>
+  <h3>あなたのバーコード</h3>
+  <% barcode = Barby::Code128B.new(current_user.barcode_number) %>
+  <%= image_tag "data:image/png;base64,#{Base64.encode64(barcode.to_png)}" %>
+<% else %>
+  <p>バーコード準備中</p>
+<% end %>
+
+
+<h1>登録した本一覧</h1>
+
+<%= link_to "新しい本を登録", new_book_path %>
+
+<table border="1">
+  <tr>
+    <th>本の名前</th>
+    <th>返却日</th>
+    <th>操作</th>
+  </tr>
+  <% @books.each do |book| %>
+    <tr>
+      <td><%= book.title %></td>
+      <td><%= book.due_date.strftime("%Y-%m-%d") %></td>
+      <td>
+        <%= button_to "返却", book_path(book), method: :delete, data: { confirm: "本を返却しますか？" } %>
+      </td>            
+    </tr>
+  <% end %>
+</table>

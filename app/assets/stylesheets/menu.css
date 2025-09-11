@@ -1,0 +1,95 @@
+.container1{
+  width: 100%;
+  padding: 0 10;
+  margin: 0 auto;
+}
+
+header {
+  height: 60px;
+  width: 100%;
+  background-color: #9e8db3;
+  position :fixed;
+  top: 0;
+}
+
+.header-logo h1{
+    float:left;
+    color: #f9e798;
+    margin-top: 7px; 
+}
+
+.main {
+  width: 100%;
+  padding: 90px 0 100px 0;
+  background-color: #b0a5c1;
+  text-align: center;
+  color: #ffffff;
+}
+
+.start{
+  height: 60px;
+  width: 180px;
+  background-color: #9e8db3;
+  border-radius: 5px;
+  text-align: center;
+  font-size: 25px;
+  color: #f9e798;
+}
+
+.container{
+  color:blue;
+  float: left;
+
+  background-color:rorikon;
+}
+
+
+
+
+footer{
+background-color: #E9E9DC;
+float: top;
+
+}
+.home{
+font-size: 15px;
+  float: left;
+  width: 125px;
+}
+.search{
+   font-size: 15px;
+   float: left;
+  width: 125%;
+}
+.notice{
+  font-size: 15px;
+  float: left;
+  width: 125%;
+}
+.account{
+ font-size: 15px;
+  float: left;
+  width: 125%;  
+}
+
+footer{
+  position: absolute;
+  bottom: 0;
+ 
+  z-index: 0;
+}
+
+.h2{
+  font-size: 15px;
+}
+.header-logo{
+background-color:#9e8db3;
+}
+
+
+
+/*当番活動表ページ*/
+.figure{
+    width:500px;
+    height:auto;
+}
