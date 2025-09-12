@@ -26,11 +26,15 @@ test:
 # is mounted as a persistent Docker volume in config/deploy.yml.
 production:
   <<: *default
-  url: <%= ENV.fetch("DATABASE_URL") %>
+  database: yourapp_production
+  username: <%= ENV["DATABASE_USER"] %>
+  password: <%= ENV["DATABASE_PASSWORD"] %>
+  host: <%= ENV["DATABASE_HOST"] %>
 
-  cable:
-    <<: *default
-    url: <%= ENV.fetch("DATABASE_URL") %>
+queue:
+  <<: *production
+  database: yourapp_queue_production
+
   
   
 
