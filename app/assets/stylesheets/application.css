@@ -1,10 +1,146 @@
-/*
- * This is a manifest file that'll be compiled into application.css.
- *
- * With Propshaft, assets are served efficiently without preprocessing steps. You can still include
- * application-wide styles in this file, but keep in mind that CSS precedence will follow the standard
- * cascading order, meaning styles declared later in the document or manifest will override earlier ones,
- * depending on specificity.
- *
- * Consider organizing styles into separate files for maintainability.
- */
+* {
+  box-sizing: border-box;
+}
+
+header {
+  height: 60px;
+  width: 100%;
+  background-color: #c5b49c;
+  position :fixed;
+  top: 0;
+  opacity:0.95;
+}
+
+.header-logo h1{
+  float:left;
+  color: #1a2d44;
+  margin-top: 7px; 
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  padding: 90px 0 100px 0;
+  background-color: #1a2d44;
+  text-align: center;
+  color: #c5b49c;
+}
+
+
+
+.container1 {
+  width: 100%;
+  padding: 0 15;
+  margin: 0 auto;
+}
+
+.explanation {
+  float: left;
+  width: 50%;
+}
+
+.login-btn {
+  display: inline-block;
+  height: 60px;
+  width: 190px;
+  padding: 15px;
+  margin-top: 70px;
+  border-radius: 5px;
+  font-size: 20px;
+  color: #1a2d44;
+  background-color: #c5b49c;
+  opacity:0.7;
+  box-shadow: 4px 4px #8f8271;
+}
+
+.login-btn:hover {
+  opacity:1.0;
+}
+
+.login-btn:active {
+  box-shadow:none;
+  position:relative;
+  top:4px;
+  left:4px;
+}
+
+.field{
+  padding: 15px;
+}
+
+footer{
+  height: 60px;
+  width: 100%;
+  position: fixed;
+  bottom: 0;
+  background-color: #c5b49c;
+  opacity:0.95;
+  margin-bottom: 2px;
+  border-radius: 30px;
+}
+
+.switch{
+  margin-top: 17px;
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.icon{
+  width: 25%;
+}
+
+.home{
+font-size: 15px;
+  float: left;
+  width: 125px;
+}
+.search{
+   font-size: 15px;
+   float: left;
+  width: 125%;
+}
+.notice{
+  font-size: 15px;
+  float: left;
+  width: 125%;
+}
+.account{
+ font-size: 15px;
+  float: left;
+  width: 125%;  
+}
+
+.h2{
+  font-size: 15px;
+}
+
+.header-logo{
+background-color:#9e8db3;
+}
+
+
+
+/*当番活動表ページ*/
+.figure{
+    width:400px;
+    height:auto;
+}
+
+
+.submit{
+    color:#ff8c00;
+    font-size: 25px;
+}
+.table{
+    margin:50px;
+}
+.nu{
+    margin-top:30px;
+}
+.link{
+    color:#ff8c00;
+}
+.actions{
+  padding-bottom:20px;
+}

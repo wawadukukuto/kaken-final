@@ -76,3 +76,5 @@ gem 'chunky_png'
 group :production do
   gem 'pg', '~> 1.1'
 end
+
+gem 'sqlite3'

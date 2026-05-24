@@ -1,0 +1,302 @@
+- subject: 校長
+  name: 野本
+  barcode_number: "760080000091"
+
+- subject: 教頭
+  name: 岸
+  barcode_number: "760080000107"
+
+- subject: 国語
+  name: 樋口
+  barcode_number: "760080000015"
+
+- subject: 国語
+  name: 堀内
+  barcode_number: "760080000026"
+
+- subject: 国語
+  name: 水野
+  barcode_number: "760080000002"
+
+- subject: 社会
+  name: 清水
+  barcode_number: "760080000114"
+
+- subject: 社会
+  name: 野溝
+  barcode_number: "760080000004"
+
+- subject: 社会
+  name: 横内
+  barcode_number: "760080000040"
+
+- subject: 数学
+  name: 縣
+  barcode_number: "760080000109"
+
+- subject: 数学
+  name: 飯森
+  barcode_number: "760080000005"
+
+- subject: 数学
+  name: 春原
+  barcode_number: "760080000008"
+
+- subject: 数学
+  name: 牧野内
+  barcode_number: "760080000068"
+
+- subject: 数学
+  name: 矢田
+  barcode_number: "760080000069"
+
+- subject: 理
+  name: 奥原
+  barcode_number: "760080000111"
+
+- subject: 理
+  name: 小島
+  barcode_number: "760080000065"
+
+- subject: 理
+  name: 中島
+  barcode_number: "760080000070"
+
+- subject: 理
+  name: 山岸
+  barcode_number: "760080000041"
+
+- subject: 保健体育
+  name: 宮島
+  barcode_number: "760080000029"
+
+- subject: 保健体育
+  name: 土屋
+  barcode_number: "760080000016"
+
+- subject: 保健体育
+  name: 池田
+  barcode_number: "760080000057"
+
+- subject: 保健体育
+  name: 柳瀬
+  barcode_number: "760080000014"
+
+- subject: 音楽
+  name: 小林
+  barcode_number: "760080000058"
+
+- subject: 音楽
+  name: 降旗
+  barcode_number: "760080000122"
+
+- subject: 美術
+  name: 杉本
+  barcode_number: "760080000118"
+
+- subject: 美術
+  name: 古畑
+  barcode_number: "760080000123"
+
+- subject: 英語
+  name: 佐藤
+  barcode_number: "760080000022"
+
+- subject: 英語
+  name: 猿田
+  barcode_number: "760080000018"
+
+- subject: 英語
+  name: 島田
+  barcode_number: "760080000059"
+
+- subject: 英語
+  name: 柳沢
+  barcode_number: "760080000007"
+
+- subject: 家庭
+  name: 磯野
+  barcode_number: "760080000120"
+
+- subject: 家庭
+  name: 高木
+  barcode_number: "760080000019"
+
+- subject: 機械
+  name: 今井
+  barcode_number: "760080000074"
+
+- subject: 機械
+  name: 小林
+  barcode_number: "760080000024"
+
+- subject: 機械
+  name: 清水
+  barcode_number: "760080000060"
+
+- subject: 機械
+  name: 下田
+  barcode_number: "760080000036"
+
+- subject: 機械
+  name: 白澤
+  barcode_number: "760080000082"
+
+- subject: 機械
+  name: 田中
+  barcode_number: "760080000073"
+
+- subject: 機械
+  name: 新田
+  barcode_number: "760080000374"
+
+- subject: 機械
+  name: 花岡
+  barcode_number: "760080000066"
+
+- subject: 機械
+  name: 水島
+  barcode_number: "760080000116"
+
+- subject: 機械
+  name: 山口（新）
+  barcode_number: "760080000076"
+
+- subject: 機械
+  name: 山口（英）
+  barcode_number: "760080000083"
+
+- subject: 機械
+  name: 山崎
+  barcode_number: "760080000121"
+
+- subject: 電気
+  name: 青島
+  barcode_number: "760080000108"
+
+- subject: 電気
+  name: 秋山
+  barcode_number: "760080000009"
+
+- subject: 電気
+  name: 今井
+  barcode_number: "760080000032"
+
+- subject: 電気
+  name: 小栗
+  barcode_number: "760080000113"
+
+- subject: 電気
+  name: 松宗
+  barcode_number: "760080000010"
+
+- subject: 電気
+  name: 丸山
+  barcode_number: "760080000031"
+
+- subject: 電気
+  name: 甕
+  barcode_number: "760080000055"
+
+- subject: 電子工業
+  name: 遠藤
+  barcode_number: "760080000481"
+
+- subject: 電子工業
+  name: 岡沢
+  barcode_number: "760080000110"
+
+- subject: 電子工業
+  name: 川上
+  barcode_number: "760080000115"
+
+- subject: 電子工業
+  name: 小林
+  barcode_number: "760080000112"
+
+- subject: 電子工業
+  name: 佐原
+  barcode_number: "760080000062"
+
+- subject: 電子工業
+  name: 白木
+  barcode_number: "760080000023"
+
+- subject: 電子工業
+  name: 土肥
+  barcode_number: "760080000037"
+
+- subject: 電子工業
+  name: 松村
+  barcode_number: "760080000078"
+
+- subject: 電子工業
+  name: 三上
+  barcode_number: "760080000119"
+
+- subject: 電子工業
+  name: 三澤
+  barcode_number: "760080000911"
+
+- subject: 電子工業
+  name: 吉江
+  barcode_number: "760080000085"
+
+- subject: 養護
+  name: 小林
+  barcode_number: "760080000052"
+
+- subject: ALT
+  name: ザック
+  barcode_number: "760080000086"
+
+- subject: 支援
+  name: 長澤
+  barcode_number: "760080000079"
+
+
+- subject: 事務
+  name: 山村
+  barcode_number: "760080000124"
+
+- subject: 事務
+  name: 横川
+  barcode_number: "760080000012"
+
+- subject: 事務
+  name: 斉藤
+  barcode_number: "760080000125"
+
+- subject: 事務
+  name: 寺沢
+  barcode_number: "760080000063"
+
+- subject: 事務
+  name: 三村
+  barcode_number: "760080000087"
+
+- subject: 事務
+  name: 武良
+  barcode_number: "760080000081"
+
+- subject: 事務
+  name: 窪田
+  barcode_number: "760080000039"
+
+- subject: 事務
+  name: 池沢
+  barcode_number: "760080000089"
+
+- subject: 事務
+  name: 岡野
+  barcode_number: "760080000126"
+
+- subject: 事務
+  name: 小岩井
+  barcode_number: "760003540390"
+
+- subject: 事務
+  name: 節子
+  barcode_number: "760080000354"
+
+

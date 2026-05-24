@@ -1,49 +1,15 @@
-<!DOCTYPE html>
-<html>
- <head>
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta charset="utf-8">
-  <title>Librapl</title>
-  <link rel="stylesheet" href="menu.css">
- </head>
- <body>
-  <header>
-     <div class = "header-logo">
-            <p>Librapl</p>
-     </div>
-  </header>
-　 <div class="lending">
-    <p5>貸し出し中の本一覧</p5>
+<h1>としょかんだより</h1>
+<img class="figure" src="/images/12letter.jpg">
+<h1>New books</h1>
+<img class="figure" src="/images/12letter2.jpg">
+<h1>企画</h1>
+<img class="figure" src="/images/12letter2.jpg">
+<footer>
+  <div class="switch">
+    <%=link_to image_tag('https://storage.freeicon.com/free-house-icon-naf7k27n-Fbb',class:"icon"),"/menu/index" %>
+    <%=link_to image_tag('https://storage.freeicon.com/free-magnifying-glass-icon-MLX9cPTwR3G4',class:"icon"),"https://private.calil.jp/gk-2004184-1ux67/" %>
+    <%=link_to image_tag('https://storage.freeicon.com/free-book-icon-dSp4Hzoff8Cf',class:"icon"),"/books" %>
+    <%=link_to image_tag('https://storage.freeicon.com/free-clipboard-list-icon-RCFIycJBwr2W',class:"icon"),"/menu/committee" %>
   </div>
-   <top>
-    <div class="">
-    </div>
-
-
-
-   </top>
-
-  
-  <footer>
-  <div class="home">
-   <%=link_to("ホーム","/menu/index")%>
-   </div>
-  <div class="search">
-  <%=link_to("蔵書検索","https://private.calil.jp/gk-2004184-1ux67/")%>
-  </div>
-   <div class="notice">
-   <%=link_to("借りる","/books")%>
-   </div>
-   <div class="figure">
-   <%=link_to("当番活動表","/menu/committee")%>
-   </div>
-  </footer>
+</footer>
  
-
-
-  <h1>Menu#index</h1>
-  <p>Find me in app/views/menu/index.html.erb</p>
-  <%=link_to("当番活動表","/menu/committee")%>
-  
-</body>
-</html>

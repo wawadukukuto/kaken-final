@@ -4,32 +4,115 @@
   <%= render "devise/shared/error_messages", resource: resource %>
 
   <div class="field">
-    <%= f.label :name %><br>
+    <%= f.label :ニックネーム %><br>
     <%= f.text_field :name %>
   </div>
   
   <div class="field">
-    <%= f.label :email %><br />
+    <%= f.label :メールアドレス %><br />
     <%= f.email_field :email, autofocus: true, autocomplete: "email" %>
   </div>
 
   <div class="field">
-    <%= f.label :password %>
+    <%= f.label :パスワード %>
     <% if @minimum_password_length %>
-    <em>(<%= @minimum_password_length %> characters minimum)</em>
+    <em>(<%= @minimum_password_length %> 字以上)</em>
     <% end %><br />
     <%= f.password_field :password, autocomplete: "new-password" %>
   </div>
 
   <div class="field">
-    <%= f.label :password_confirmation %><br />
+    <%= f.label :パスワード（確認） %><br />
     <%= f.password_field :password_confirmation, autocomplete: "new-password" %>
   </div>
 
-  <div class="actions">
-    <%= f.submit "Sign up" %>
-  </div>
-  
-<% end %>
+  <div class="field">
+  <%= f.label :role, "区分" %><br>
+  <%= f.radio_button :role, :student, checked: true %> 生徒
+  <%= f.radio_button :role, :teacher %> 先生
+</div>
 
-<%= render "devise/shared/links" %>
+<div id="student-fields">
+  <div class="field">
+    <% years = (Date.current.year).downto(Date.current.year - 3).to_a %>
+
+    <%= f.label :admission_year, "入学年度" %>
+    <%= f.select :admission_year,
+             options_for_select(years, f.object.admission_year),
+             include_blank: "選択する" %>
+  </div>
+
+  <% class_options = [
+    ["MA", 1],
+    ["MB", 2],
+    ["E",  3],
+    ["TA", 4],
+    ["TB", 5],
+  ] %>
+
+  <div class="field">
+    <%= f.label :first_year_class_no, "1年時のクラス" %>
+    <%= f.select :first_year_class_no,
+                 options_for_select(class_options, f.object.first_year_class_no),
+                 include_blank: "選択する" %>
+  </div>
+
+  <div class="field">
+    <%= f.label :first_year_number_in_class, "1年時の番号" %>
+    <%= f.select :first_year_number_in_class, options_for_select((1..40).to_a, f.object.first_year_number_in_class), include_blank: "選択する" %>
+  </div>
+</div>
+
+<div id="teacher-fields" style="display:none;">
+  
+
+  <div class="field">
+    <%= f.label :teacher_id, "名前" %>
+    <select name="user[teacher_id]" id="teacher-name">
+      <option value="">教科を選ぶと表示されます</option>
+      <% Teacher.order(:subject, :name).each do |t| %>
+        <option value="<%= t.id %>" data-subject="<%= t.subject %>"><%= t.name %></option>
+      <% end %>
+    </select>
+  </div>
+</div>
+
+<script>
+  function toggleRoleFields() {
+    const student = document.querySelector('input[name="user[role]"][value="student"]')?.checked;
+    document.getElementById("student-fields").style.display = student ? "block" : "none";
+    document.getElementById("teacher-fields").style.display = student ? "none" : "block";
+  }
+
+  function filterTeachersBySubject() {
+    const subject = document.getElementById("teacher-subject").value;
+    const select = document.getElementById("teacher-name");
+    const options = Array.from(select.querySelectorAll("option"));
+
+    options.forEach((opt, idx) => {
+      if (idx === 0) return;
+      opt.hidden = (opt.dataset.subject !== subject);
+    });
+
+    select.value = "";
+  }
+
+  document.addEventListener("change", (e) => {
+    if (e.target.name === "user[role]") toggleRoleFields();
+    if (e.target.id === "teacher-subject") filterTeachersBySubject();
+  });
+
+  document.addEventListener("DOMContentLoaded", () => {
+    toggleRoleFields();
+    filterTeachersBySubject();
+  });
+</script>
+
+
+    <div class="actions">
+      <%= f.submit "登録" %>
+    </div>
+  
+  <% end %>
+
+  <%=  link_to "ログイン", new_session_path(resource_name) ,class:'link'%>

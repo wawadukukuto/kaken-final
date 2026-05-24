@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.0].define(version: 2025_09_10_043959) do
+ActiveRecord::Schema[8.0].define(version: 2026_01_08_133623) do
   create_table "books", force: :cascade do |t|
     t.string "title"
     t.date "due_date"
@@ -18,6 +18,14 @@ ActiveRecord::Schema[8.0].define(version: 2025_09_10_043959) do
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
     t.index ["user_id"], name: "index_books_on_user_id"
+  end
+
+  create_table "teachers", force: :cascade do |t|
+    t.string "subject"
+    t.string "name"
+    t.string "barcode_number"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
   end
 
   create_table "users", force: :cascade do |t|
@@ -30,9 +38,16 @@ ActiveRecord::Schema[8.0].define(version: 2025_09_10_043959) do
     t.datetime "updated_at", null: false
     t.string "name"
     t.string "barcode_number"
+    t.integer "role", default: 0, null: false
+    t.integer "teacher_id"
+    t.integer "admission_year"
+    t.integer "first_year_class_no"
+    t.integer "first_year_number_in_class"
     t.index ["email"], name: "index_users_on_email", unique: true
     t.index ["reset_password_token"], name: "index_users_on_reset_password_token", unique: true
+    t.index ["teacher_id"], name: "index_users_on_teacher_id"
   end
 
   add_foreign_key "books", "users"
+  add_foreign_key "users", "teachers"
 end
